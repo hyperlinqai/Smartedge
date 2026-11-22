@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-emerald: #00D65B;
+  --color-brand-saffron: #FF8C00;
+  --color-brand-navy: #071325;
+  --color-brand-navy-elevated: #101C2E;
+  --color-brand-navy-card: #142032;
+  --color-brand-navy-border: #253144;
+  --color-brand-on-navy: #F0F3FF;
+  --color-brand-on-navy-muted: #A0ABC3;
+  --color-success: #008744;
+  --color-on-success: #FFFFFF;
+  --color-warning: #BC5C00;
+  --color-on-warning: #060606;
+
+  --color-light-primary: #006B35;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #008744;
+  --color-light-on-primary-container: #F9FFF6;
+  --color-light-secondary: #974800;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FD8626;
+  --color-light-on-secondary-container: #622D00;
+  --color-light-error: #BA1A1A;
+  --color-light-error-container: #FFDAD6;
+  --color-light-background: #F9F9FF;
+  --color-light-on-background: #101C2E;
+  --color-light-surface: #F9F9FF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F0F3FF;
+  --color-light-surface-container: #E7EEFF;
+  --color-light-surface-container-high: #DFE8FF;
+  --color-light-on-surface: #101C2E;
+  --color-light-surface-variant: #D9E6D8;
+  --color-light-on-surface-variant: #3E4A3F;
+  --color-light-outline: #6E7A6E;
+  --color-light-outline-variant: #BDCABC;
+
+  --font-display: "Mulish", sans-serif;
+  --font-headline: "Mulish", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-section-lg: 96px;
+}
+
+@keyframes scanBeam {
+  0%, 100% {
+    transform: translateY(0px);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateY(104px);
+    opacity: 1;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes marqueeTrack {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+
+.animate-scan {
+  animation: scanBeam 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-float {
+  animation: floatSlow 4.2s ease-in-out infinite;
+}
+
+.animate-marquee {
+  animation: marqueeTrack 28s linear infinite;
+}
+
+.animate-dash {
+  stroke-dasharray: 6 6;
+  animation: flowDash 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scan,
+  .animate-float,
+  .animate-marquee,
+  .animate-dash {
+    animation: none !important;
+  }
+}
