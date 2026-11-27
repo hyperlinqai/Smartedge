@@ -1,6 +1,0 @@
-{
-  "name": "BizIndiapay",
-  "description": "India's Instant Payment Gateway, 24x7 BizPayouts, Retail BBPS & Smart Soundbox Infrastructure.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

@@ -1,0 +1,579 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/webp" href="assets/images/smartedge-icon.webp">
+  <title>Refund Policy — SmartEdge</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-brand-mint-soft selection:text-light-primary">
+  <div class="min-h-screen flex flex-col">
+
+        <!-- Top Site Navigation -->
+    <nav class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md lg:gap-gutter-lg">
+        <a href="index.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-md" aria-label="SmartEdge home">
+          <img src="assets/images/smartedge-logo.webp" alt="SmartEdge — Fast, Secure, Smart Payments" width="416" height="128" class="h-10 sm:h-12 w-auto object-contain" loading="eager" fetchpriority="high" decoding="async">
+        </a>
+
+        <div class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="index.html#services" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="index.html#model" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Partner Tiers</span>
+          </a>
+          <a href="index.html#why" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Why Us</span>
+          </a>
+          <a href="index.html#how" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">How it Works</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="index.html#join" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-md bg-brand-mint-soft text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a Partner</span>
+          </a>
+          <a href="https://www.smartedgepay.com/login" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md lg:px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary hover:bg-brand-green-deep transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Login</span>
+          </a>
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobileDrawer" class="hidden lg:hidden border-t border-light-outline-variant/60 bg-light-surface-container-lowest px-gutter-md py-gutter-md flex-col gap-gutter-sm">
+        <a href="index.html#services" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">Services</span></a>
+        <a href="index.html#model" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">Partner Tiers</span></a>
+        <a href="index.html#why" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">Why Us</span></a>
+        <a href="index.html#how" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">How it Works</span></a>
+        <a href="index.html#join" class="mt-gutter-xs inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-md bg-brand-mint-soft text-light-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a Partner</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Legal Header Band -->
+    <header id="top" class="relative overflow-hidden bg-brand-green-deep text-light-on-primary border-b border-light-outline-variant/40">
+      <svg class="pointer-events-none absolute inset-x-0 bottom-0 w-full h-28 text-brand-green opacity-25" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 72C320 120 640 16 960 64C1180 96 1340 88 1440 48V120H0V72Z" fill="currentColor"></path>
+      </svg>
+
+      <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl">
+        <div class="max-w-3xl flex flex-col items-start gap-gutter-md py-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary">
+            Legal · Reversals &amp; Disputes
+          </span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+            Refund Policy
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-brand-mint-soft max-w-prose text-pretty">
+            Most payment transactions are final the moment they succeed. This page explains the cases where money does come back — failed transactions, stuck reversals, wallet loads that never landed — how long each takes, and what you have to do.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary">
+              <span class="w-2 h-2 rounded-full bg-brand-green-bright" aria-hidden="true"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">In effect</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary">
+              Last updated: 25 November 2026
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-brand-mint-soft text-light-primary">
+              Applies to All Services
+            </span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Document Layout -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Sticky Table of Contents -->
+        <aside class="lg:col-span-3 lg:sticky lg:top-24">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary uppercase tracking-wider">On this page</h2>
+            <nav aria-label="Refund policy sections">
+              <ol class="grid grid-cols-2 lg:grid-cols-1 gap-x-gutter-md gap-y-gutter-xs lg:border-l lg:border-light-outline-variant/70 lg:pl-gutter-md">
+                <li><a href="#scope" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">What this policy covers</span></a></li>
+                <li><a href="#final" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">Successful transactions are final</span></a></li>
+                <li><a href="#states" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">The three outcomes</span></a></li>
+                <li><a href="#failed" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">Failed transactions &amp; reversal</span></a></li>
+                <li><a href="#tat" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">Indicative turnaround times</span></a></li>
+                <li><a href="#wallet" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">Wallet loads</span></a></li>
+                <li><a href="#aeps" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">AEPS and money transfer</span></a></li>
+                <li><a href="#wrong" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">Wrong beneficiary or amount</span></a></li>
+                <li><a href="#flight" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">Flight bookings</span></a></li>
+                <li><a href="#no" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">What is never refunded</span></a></li>
+                <li><a href="#how" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">How to raise a refund claim</span></a></li>
+                <li><a href="#what" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">What happens next</span></a></li>
+                <li><a href="#contact" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">Contact and grievances</span></a></li>
+              </ol>
+            </nav>
+          </div>
+        </aside>
+
+        <!-- Legal Prose Content -->
+        <div class="lg:col-span-9 flex flex-col gap-gutter-lg">
+          <!-- Scope Lead Card -->
+          <div class="bg-brand-mint-soft border border-light-secondary-container rounded-lg p-gutter-lg">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              This policy forms part of our Terms &amp; Conditions and applies to every Service on the SmartEdge platform. Read section 2 first: it explains why a successful transaction cannot simply be cancelled, which is the single biggest source of confusion at the counter.
+            </p>
+          </div>
+
+          <!-- Clause 1 -->
+          <section id="scope" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">1. What this policy covers</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              It covers money moving back to a partner&#39;s SmartWallet, or to a Customer&#39;s account, on Services delivered through SmartEdge — Domestic Money Transfer, AEPS, mobile and DTH recharge, BBPS bill payments, credit card bill payment, LIC and insurance premium collection, flight booking, CMS collection and SmartGateway.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              It does not cover commission disputes, which are handled under the <strong class="font-semibold text-light-primary">Terms &amp; Conditions</strong>.
+            </p>
+          </section>
+
+          <!-- Clause 2 -->
+          <section id="final" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">2. Successful transactions are final</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              When a transaction succeeds, the money has already left the system and reached the beneficiary, the biller or the operator. We cannot pull it back, and neither can the Partner Bank.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              This means there is <strong class="font-semibold text-light-on-surface">no cancellation, no &#34;change of mind&#34; refund and no recall</strong> on a successful:
+            </p>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Money Transfer to a beneficiary account</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">AEPS cash withdrawal</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Recharge, DTH, Top-up or Bill Payment</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Credit card Bill Payment or Insurance Premium</span>
+              </li>
+            </ul>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Refunds arise in one situation only: <strong class="font-semibold text-light-on-surface">the money did not do what it was supposed to do.</strong> A transaction failed but the wallet was debited. A reversal is stuck. A load never landed.
+            </p>
+            <div class="rounded-md bg-refund-red-soft border border-refund-red/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-refund-red shrink-0" aria-hidden="true">gpp_maybe</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-refund-red">Check the beneficiary before you confirm</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                  If you send money to the wrong account because a digit was typed wrong, the transaction is still successful — it just reached the wrong person. Getting it back depends entirely on that person agreeing to return it. See section 8.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 3 -->
+          <section id="states" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">3. The three outcomes</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Every transaction ends in one of three states. Read the state before you promise the Customer anything.
+            </p>
+
+            <div class="overflow-x-auto border border-light-outline-variant/70 rounded-lg">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant/70">
+                  <tr>
+                    <th data-design-text-token="label-md" class="w-36 font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">State</th>
+                    <th data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">What it means</th>
+                    <th data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">What you do</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant/60">
+                  <tr>
+                    <td class="px-gutter-md py-gutter-sm align-top">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-success-green-soft text-success-green">Success</span>
+                    </td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">The beneficiary, biller or operator has the money.</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Give the Customer the receipt. Nothing else to do.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-sm align-top">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-refund-red-soft text-refund-red">Failed</span>
+                    </td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">The transaction did not go through. Your wallet is credited back automatically.</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Confirm the wallet credit, then retry if the Customer wants.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-sm align-top">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-warning-amber-soft text-warning-amber">Pending</span>
+                    </td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">The Partner Bank has not confirmed either way yet.</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm"><strong class="font-semibold text-light-on-surface">Wait.</strong> Do not retry. See the warning below.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="rounded-md bg-warning-amber-soft border border-warning-amber/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-warning-amber shrink-0" aria-hidden="true">warning</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-warning-amber">Never retry a pending transaction</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                  A pending transaction can still succeed. If you retry it and both go through, the Customer receives the money twice and <strong class="font-semibold">your wallet carries the loss</strong> until the beneficiary returns it. Wait for the status to settle, then act on the result.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 4 -->
+          <section id="failed" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">4. Failed transactions and auto-reversal</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              When a transaction fails, the amount is credited back to your SmartWallet automatically. Any commission credited on it is reversed too, since commission only accrues on successful transactions.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Most auto-reversals land <strong class="font-semibold text-light-on-surface">instantly</strong>. Where the Partner Bank has to confirm the failure first, the credit follows once we receive that confirmation. If a transaction shows as failed but your wallet has not been credited within <strong class="font-semibold text-light-on-surface">T+1 working day</strong>, raise a dispute from your dashboard with the transaction ID.
+            </p>
+            <div class="rounded-md bg-info-blue-soft border border-info-blue/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-info-blue shrink-0" aria-hidden="true">info</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-info-blue">Reversals follow RBI&#39;s turnaround times</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Where a customer account is debited but the transaction fails, reversal timelines follow RBI&#39;s Harmonisation of Turn Around Time and customer compensation for failed transactions framework. Where that framework applies and the Partner Bank misses the timeline, compensation is payable by the bank concerned — we will raise and pursue the claim on your behalf, but we do not decide it.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 5 -->
+          <section id="tat" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">5. Indicative turnaround times</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              These are the timelines we work to, measured from when you raise the dispute with a valid transaction ID. <strong class="font-semibold text-light-on-surface">T</strong> is the transaction date; days are working days unless stated.
+            </p>
+
+            <div class="overflow-x-auto border border-light-outline-variant/70 rounded-lg">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant/70">
+                  <tr>
+                    <th data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Scenario</th>
+                    <th data-design-text-token="label-md" class="w-40 font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Resolved by</th>
+                    <th data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Money goes to</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant/60">
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Transaction failed, wallet debited</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">Instant to T+1</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Your SmartWallet</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">AEPS — cash not dispensed, account debited</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">T+5</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Customer&#39;s bank account</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">DMT — beneficiary not credited, transaction failed</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">T+1 to T+5</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Your SmartWallet</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Recharge / DTH — not delivered</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">T+3 to T+7</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Your SmartWallet</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">BBPS bill payment — not posted by biller</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">T+5 to T+7</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Your SmartWallet</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Credit card bill / insurance — not posted</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">T+7</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Your SmartWallet</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Wallet load — debited, not credited</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">T+1 to T+3</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Your SmartWallet or source account</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Flight booking — cancellation refund</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">7–21 days</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Per airline rules, less charges</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Transaction stuck pending</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">Up to T+7</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant px-gutter-md py-gutter-sm">Depends on final status</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              These are targets, not guarantees. The Partner Bank, biller, operator or airline controls the outcome and the clock. Where a case needs a bank-side investigation, it can take longer, and we will tell you if it does.
+            </p>
+          </section>
+
+          <!-- Clause 6 -->
+          <section id="wallet" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">6. Wallet loads</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">If your bank account was debited for a load and your wallet was not credited:</p>
+            <ol class="flex flex-col gap-gutter-xs list-decimal pl-gutter-lg">
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Wait 30 minutes — most delayed loads settle on their own.</li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Raise a dispute from your dashboard with the UTR / RRN number and a screenshot of the bank debit.</li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">We trace it with the collecting bank. If the money reached us, we credit your wallet. If it never reached us, the bank returns it to your source account.</li>
+            </ol>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Loads from an account not registered in your name may be frozen and returned to source, and may trigger a KYC review. <strong class="font-semibold text-light-on-surface">Wallet balance is not refundable to your bank on demand as a &#34;refund&#34;.</strong> To take money out, use Redeem &amp; Payout in your dashboard.
+            </p>
+          </section>
+
+          <!-- Clause 7 -->
+          <section id="aeps" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">7. AEPS and Money Transfer</h2>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">AEPS — Cash not dispensed</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                If the Customer&#39;s account was debited but you did not hand over cash, the money goes back to the <strong class="font-semibold text-light-on-surface">Customer&#39;s own bank account</strong>, not to your wallet. We raise it with the Partner Bank; the Customer should also raise it with their bank, quoting the RRN. Keep your receipts and register if cash was dispensed.
+              </p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">DMT — beneficiary not credited</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                If the transfer failed, the amount returns to your wallet within the TAT above. If the transfer succeeded but the beneficiary says the money has not arrived, ask them to check with their bank using the RRN before raising a dispute.
+              </p>
+            </div>
+            <div class="rounded-md bg-warning-amber-soft border border-warning-amber/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-warning-amber shrink-0" aria-hidden="true">warning</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-warning-amber">Do not pay a Customer out of your own pocket on a pending transaction</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                  If you give cash against a pending AEPS transaction and it then fails, the money returns to the Customer&#39;s account and you carry the loss. Wait for the final status.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 8 -->
+          <section id="wrong" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">8. Wrong beneficiary, wrong number, wrong amount</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              These are user errors, and the transaction was successful. We will help, but we cannot promise recovery.
+            </p>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Money sent to the wrong bank account</h3>
+              <ol class="flex flex-col gap-gutter-xs list-decimal pl-gutter-lg">
+                <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Raise a dispute within 24 hours with the transaction ID and the correct intended account.</li>
+                <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">We ask the Partner Bank to place a recall request with the beneficiary bank.</li>
+                <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">The beneficiary bank contacts its account holder. <strong class="font-semibold text-light-on-surface">The money can only be returned if that person consents.</strong></li>
+                <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">If they refuse, the only remaining route is a police complaint and civil action between sender and recipient.</li>
+              </ol>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              <strong class="font-semibold text-light-on-surface">Wrong mobile number or wrong amount:</strong> Once an operator delivers a recharge, it is consumed and cannot be reversed. A successful transaction for the wrong amount must be settled between you and the Customer.
+            </p>
+            <div class="rounded-md bg-refund-red-soft border border-refund-red/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-refund-red shrink-0" aria-hidden="true">gpp_maybe</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-refund-red">Confirm before you press confirm</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                  Read the beneficiary name, account number and amount back to the Customer, and get them to confirm, before you submit. It takes ten seconds and prevents almost every case in this section.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 9 & 10 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <section id="flight" class="scroll-mt-24 h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-sm">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">9. Flight Bookings</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                Flight refunds follow the <strong class="font-semibold text-light-on-surface">airline&#39;s fare rules</strong>, not ours. Cancel from your dashboard before departure. Convenience fees and booking charges are non-refundable, and commission is reversed. Refunds land in your wallet once released by the airline (typically 7–21 days).
+              </p>
+            </section>
+
+            <section id="no" class="scroll-mt-24 h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-sm">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">10. What is never refunded</h2>
+              <ul class="flex flex-col gap-gutter-xs">
+                <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Successful transactions where the Customer changed their mind</li>
+                <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Convenience fees, platform fees, and gateway charges on delivered orders</li>
+                <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Losses from retrying or paying cash on a pending transaction</li>
+                <li data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Disputes raised after the 7-day window or taxes already deposited</li>
+              </ul>
+            </section>
+          </div>
+
+          <!-- Clause 11 -->
+          <section id="how" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">11. How to raise a refund claim</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Raise it from your dashboard — that creates a ticket with a reference number and starts the clock. Email only if you cannot log in. Have ready: Partner ID, registered mobile, Transaction ID / RRN / UTR, date/time/amount, status screenshot, and bank debit screenshot (for wallet loads) or Customer bank details (for AEPS).
+            </p>
+
+            <div class="overflow-x-auto border border-light-outline-variant/70 rounded-lg">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant/70">
+                  <tr>
+                    <th data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Service</th>
+                    <th data-design-text-token="label-md" class="w-64 font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Raise within</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant/60">
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">DMT, AEPS, CMS, SmartGateway</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">7 days of the transaction</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Recharge, DTH, BBPS, credit card, insurance</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">7 days of the transaction</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Wallet load not credited</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm tabular-nums">7 days of the debit</td>
+                  </tr>
+                  <tr>
+                    <td data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface px-gutter-md py-gutter-sm">Flight cancellation</td>
+                    <td data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary px-gutter-md py-gutter-sm">Per airline fare rules, before departure</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="rounded-md bg-warning-amber-soft border border-warning-amber/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-warning-amber shrink-0" aria-hidden="true">warning</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-warning-amber">Late claims usually cannot be fixed</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                  Partner Banks and operators close their own dispute windows. Once a window shuts, the claim cannot be raised at all — however genuine it is. Raise it the same day you notice it.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 12 -->
+          <section id="what" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">12. What happens after you raise it</h2>
+            <ol class="flex flex-col gap-gutter-xs list-decimal pl-gutter-lg">
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"><strong class="font-semibold text-light-on-surface">Acknowledgement — within 48 hours.</strong> You get a ticket number.</li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"><strong class="font-semibold text-light-on-surface">Verification.</strong> We check the transaction log and status at our end.</li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"><strong class="font-semibold text-light-on-surface">Escalation.</strong> If it needs a bank or operator decision, we raise it with them and give you their reference.</li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"><strong class="font-semibold text-light-on-surface">Outcome.</strong> We tell you the result and the reason. If approved, the credit goes to your wallet — or to the Customer&#39;s account where the debit was theirs.</li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"><strong class="font-semibold text-light-on-surface">Closure.</strong> We aim to close every ticket within <strong class="font-semibold text-light-on-surface">15 days</strong> (up to 45 days if waiting on a bank investigation).</li>
+            </ol>
+          </section>
+
+          <!-- Clause 13: Contact and Grievances -->
+          <section id="contact" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">13. Contact and grievances</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              For anything about a refund or dispute — start here.
+            </p>
+
+            <div class="rounded-xl bg-brand-green-deep text-light-on-primary p-gutter-lg emerald-glow-shadow flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-primary">Grievance Officer — SmartEdge</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary">48h Acknowledgement</span>
+              </div>
+              <dl class="grid grid-cols-1 sm:grid-cols-12 gap-y-gutter-sm gap-x-gutter-md">
+                <dt data-design-text-token="label-md" class="sm:col-span-3 font-label text-label-md text-brand-mint-soft">Company</dt>
+                <dd data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-primary">SMARTEDGE DIGITAL PRIVATE LIMITED</dd>
+
+                <dt data-design-text-token="label-md" class="sm:col-span-3 font-label text-label-md text-brand-mint-soft">Address</dt>
+                <dd data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-primary">5010, 3rd Floor, Rustomjee Eaze Zone Mall, Goregaon-Mulund Link Road, Goregaon West, Mumbai – 400062</dd>
+
+                <dt data-design-text-token="label-md" class="sm:col-span-3 font-label text-label-md text-brand-mint-soft">Email</dt>
+                <dd data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-primary">info@smartedgepay.com</dd>
+
+                <dt data-design-text-token="label-md" class="sm:col-span-3 font-label text-label-md text-brand-mint-soft">Phone</dt>
+                <dd data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-primary tabular-nums">+91-7028004548</dd>
+
+                <dt data-design-text-token="label-md" class="sm:col-span-3 font-label text-label-md text-brand-mint-soft">Hours</dt>
+                <dd data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-primary">Mon–Sat, 10:00–18:00 IST</dd>
+              </dl>
+            </div>
+          </section>
+
+          <!-- Sibling Legal Documents -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch pt-gutter-sm">
+            <a href="terms-conditions.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow hover:border-brand-green transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Related</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Terms &amp; Conditions</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Eligibility, SmartWallet, commission, prohibited use, liability and how disputes with us are settled.</p>
+            </a>
+
+            <a href="privacy-policy.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow hover:border-brand-green transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Related</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Privacy Policy</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">What we collect, why we hold it, how Aadhaar and biometric data are handled, and your rights under the DPDP Act.</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant/60 pt-gutter-xl pb-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <a href="#top" class="flex items-center gap-gutter-sm">
+              <img src="assets/images/smartedge-logo.webp" alt="SmartEdge — Fast, Secure, Smart Payments" width="416" height="128" class="h-11 sm:h-[52px] w-auto object-contain" loading="lazy" decoding="async">
+            </a>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+              Welcome to <strong class="font-semibold text-light-on-surface">SmartEdge</strong>, your trusted fintech partner for secure and innovative financial solutions. We simplify operations, enhance customer experiences, and help businesses grow with confidence.
+            </p>
+            <ul class="flex flex-col gap-gutter-xs text-light-on-surface-variant">
+              <li><span data-design-text-token="body-sm" class="font-body text-body-sm"><strong class="font-semibold text-light-on-surface">Mobile:</strong> +91-7028004548</span></li>
+              <li><span data-design-text-token="body-sm" class="font-body text-body-sm"><strong class="font-semibold text-light-on-surface">Email:</strong> info@smartedgepay.com</span></li>
+              <li><span data-design-text-token="body-sm" class="font-body text-body-sm"><strong class="font-semibold text-light-on-surface">Address:</strong> 5010, 3rd Floor, Rustomjee Eaze Zone Mall, Goregaon-Mulund Link Road, Goregaon West, Mumbai – 400062</span></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2 lg:col-start-7 flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Services</h4>
+            <a href="index.html#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">AEPS</span></a>
+            <a href="index.html#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Recharge &amp; DTH</span></a>
+            <a href="index.html#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Bill Payments</span></a>
+            <a href="index.html#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">SmartGateway</span></a>
+          </div>
+
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Partners</h4>
+            <a href="index.html#model" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Retailer</span></a>
+            <a href="index.html#model" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Distributor</span></a>
+            <a href="index.html#model" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Super Distributor</span></a>
+            <a href="index.html#reviews" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Reviews</span></a>
+          </div>
+
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Support</h4>
+            <a href="terms-conditions.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Terms &amp; Conditions</span></a>
+            <a href="privacy-policy.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Privacy Policy</span></a>
+            <a href="refund-policy.html" class="font-label text-label-lg text-light-primary"><span data-design-text-token="label-lg">Refund Policy</span></a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-md border-t border-light-outline-variant/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm sm:gap-gutter-md text-light-on-surface-variant">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">© 2026 SmartEdge Digital Private Limited. All rights reserved.</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Made in India</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

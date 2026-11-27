@@ -1,0 +1,609 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/webp" href="assets/images/smartedge-icon.webp">
+  <title>Terms &amp; Conditions — SmartEdge</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-brand-mint-soft selection:text-light-primary">
+  <div class="min-h-screen flex flex-col">
+
+        <!-- Top Site Navigation -->
+    <nav class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md lg:gap-gutter-lg">
+        <a href="index.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-md" aria-label="SmartEdge home">
+          <img src="assets/images/smartedge-logo.webp" alt="SmartEdge — Fast, Secure, Smart Payments" width="416" height="128" class="h-10 sm:h-12 w-auto object-contain" loading="eager" fetchpriority="high" decoding="async">
+        </a>
+
+        <div class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="index.html#services" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="index.html#model" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Partner Tiers</span>
+          </a>
+          <a href="index.html#why" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Why Us</span>
+          </a>
+          <a href="index.html#how" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">How it Works</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="index.html#join" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-md bg-brand-mint-soft text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a Partner</span>
+          </a>
+          <a href="https://www.smartedgepay.com/login" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md lg:px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary hover:bg-brand-green-deep transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Login</span>
+          </a>
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobileDrawer" class="hidden lg:hidden border-t border-light-outline-variant/60 bg-light-surface-container-lowest px-gutter-md py-gutter-md flex-col gap-gutter-sm">
+        <a href="index.html#services" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">Services</span></a>
+        <a href="index.html#model" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">Partner Tiers</span></a>
+        <a href="index.html#why" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">Why Us</span></a>
+        <a href="index.html#how" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">How it Works</span></a>
+        <a href="index.html#join" class="mt-gutter-xs inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-md bg-brand-mint-soft text-light-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a Partner</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Legal Header Band -->
+    <header id="top" class="relative overflow-hidden bg-brand-green-deep text-light-on-primary border-b border-light-outline-variant/40">
+      <svg class="pointer-events-none absolute inset-x-0 bottom-0 w-full h-28 text-brand-green opacity-25" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 72C320 120 640 16 960 64C1180 96 1340 88 1440 48V120H0V72Z" fill="currentColor"></path>
+      </svg>
+
+      <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl">
+        <div class="max-w-3xl flex flex-col items-start gap-gutter-md py-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary">
+            Legal · Partner Agreement
+          </span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+            Terms &amp; Conditions
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-brand-mint-soft max-w-prose text-pretty">
+            These terms are the agreement between you and SMARTEDGE DIGITAL PRIVATE LIMITED. They set out what you can do on SmartEdge, what we are responsible for, and what happens when something goes wrong.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary">
+              <span class="w-2 h-2 rounded-full bg-brand-green-bright" aria-hidden="true"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">In effect</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary">
+              Last updated: 25 October 2026
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-brand-mint-soft text-light-primary">
+              Applies to All Partners
+            </span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Document Layout -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Sticky Table of Contents -->
+        <aside class="lg:col-span-3 lg:sticky lg:top-24">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary uppercase tracking-wider">On this page</h2>
+            <nav aria-label="Terms and conditions sections">
+              <ol class="grid grid-cols-2 lg:grid-cols-1 gap-x-gutter-md gap-y-gutter-xs lg:border-l lg:border-light-outline-variant/70 lg:pl-gutter-md">
+                <li><a href="#definitions" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">01. Who these terms cover</span></a></li>
+                <li><a href="#eligibility" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">02. Eligibility &amp; onboarding</span></a></li>
+                <li><a href="#account" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">03. Account &amp; credentials</span></a></li>
+                <li><a href="#wallet" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">04. SmartWallet</span></a></li>
+                <li><a href="index.html#services" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">05. How Services work</span></a></li>
+                <li><a href="#commission" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">06. Commission, fees &amp; taxes</span></a></li>
+                <li><a href="#network" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">07. Onboarding partners</span></a></li>
+                <li><a href="#prohibited" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">08. Prohibited activities</span></a></li>
+                <li><a href="#disputes" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">09. Transaction disputes</span></a></li>
+                <li><a href="#suspension" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">10. Suspension &amp; termination</span></a></li>
+                <li><a href="#ip" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">11. Intellectual property</span></a></li>
+                <li><a href="#liability" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">12. Limitation of liability</span></a></li>
+                <li><a href="#indemnity" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">13. Indemnity</span></a></li>
+                <li><a href="#changes" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">14. Changes to terms</span></a></li>
+                <li><a href="#law" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">15. Governing law</span></a></li>
+                <li><a href="#contact" class="block py-gutter-xs font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors"><span data-design-text-token="body-sm">16. Contact &amp; grievances</span></a></li>
+              </ol>
+            </nav>
+          </div>
+        </aside>
+
+        <!-- Legal Prose Content -->
+        <div class="lg:col-span-9 flex flex-col gap-gutter-lg">
+
+          <!-- Lead Acceptance Card -->
+          <div class="bg-brand-mint-soft border border-light-secondary-container rounded-lg p-gutter-lg">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              By registering for a SmartEdge account, loading your SmartWallet or processing a single transaction, you accept these terms in full. If you are accepting on behalf of a firm or company, you confirm you are authorised to bind it. If you do not agree, do not use the platform.
+            </p>
+          </div>
+
+          <!-- Clause 01 -->
+          <section id="definitions" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">1. Who these terms cover</h2>
+            <div class="flex flex-col gap-gutter-sm">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                <strong class="font-semibold text-light-on-surface">&#34;We&#34;, &#34;us&#34;, &#34;SmartEdge&#34;</strong> means Eazeee Digitech Private Limited, a company incorporated in India with its registered office at G 220, Express Zone Mall, B Wing, Next Patel Vanika, Malad East, Mumbai – 400097.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                <strong class="font-semibold text-light-on-surface">&#34;You&#34;, &#34;Partner&#34;</strong> means the person or entity holding a SmartEdge account at any tier — Retailer, Distributor or Super Distributor.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                <strong class="font-semibold text-light-on-surface">&#34;Customer&#34;</strong> means a walk-in end user you serve at your counter using the platform. A Customer has no account with us and no direct relationship with us.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                <strong class="font-semibold text-light-on-surface">&#34;Services&#34;</strong> means the facilities available in your dashboard, including Domestic Money Transfer (DMT), AEPS, mobile and DTH recharge, BBPS bill payments, credit card bill payment, insurance and LIC premium collection, flight booking, CMS collection, SmartGateway, SmartWallet and Redeem &amp; Payout.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                <strong class="font-semibold text-light-on-surface">&#34;Partner Bank / Operator&#34;</strong> means the bank, payment system participant, biller, telecom operator, airline, insurer or aggregator that actually performs a transaction you initiate.
+              </p>
+            </div>
+            <div class="rounded-md bg-info-blue-soft border border-info-blue/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-info-blue shrink-0" aria-hidden="true">info</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-info-blue">We are a technology platform</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                  SmartEdge is not a bank and does not hold a banking licence. Every regulated transaction is executed by a Partner Bank or Operator under its own licence and rules. We provide the software, routing and settlement layer that connects your counter to them.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 02 -->
+          <section id="eligibility" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">2. Eligibility and onboarding</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">To open and keep an account you must:</p>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Be at least 18 years old and legally capable of entering into a contract under the Indian Contract Act, 1872.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Operate a genuine business or counter at the address you register, and hold any licence, shop registration or GST registration that your activity requires.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Complete our KYC checks, and re-verify whenever we or a Partner Bank asks. This may include PAN, Aadhaar, proof of address, photographs of your premises, bank account details and a video or in-person verification.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Give information that is true, current and complete, and update it within 7 days of any change — particularly your address, mobile number, bank account and business ownership.</span>
+              </li>
+            </ul>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              We may approve, decline, defer or reverse an onboarding decision at our discretion, without giving reasons, including where a Partner Bank declines to accept you. Approval at one tier does not entitle you to another.
+            </p>
+          </section>
+
+          <!-- Clause 03 -->
+          <section id="account" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">3. Your account and credentials</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Your login, password, PIN, OTP, biometric device registration and API keys are personal to you. You must not share them, sell them, or let anyone else transact on your account — including staff, family members or a Distributor above you.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              You are responsible for every transaction performed with your credentials, whether or not you authorised it. Where we can show the credentials were used, the transaction is treated as yours.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Tell us immediately at <strong class="font-semibold text-light-primary">info@smartedgepay.com</strong> or <strong class="font-semibold text-light-primary tabular-nums">+91-7028004548</strong> if you suspect your account has been compromised. We will act on the report as quickly as we can, but we cannot reverse transactions already executed by a Partner Bank.
+            </p>
+            <div class="rounded-md bg-refund-red-soft border border-refund-red/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-refund-red shrink-0" aria-hidden="true">gpp_maybe</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-refund-red">One counter, one account</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                  Opening multiple accounts for the same counter, or creating accounts in another person&#39;s name to earn additional commission or override, is a breach of these terms and grounds for immediate termination and forfeiture of unpaid commission.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 04 -->
+          <section id="wallet" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">4. SmartWallet</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Your SmartWallet is a prepaid balance you maintain with us to fund transactions. It is not a bank deposit, not a savings account, and not a Prepaid Payment Instrument issued to the public.
+            </p>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">account_balance_wallet</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty"><strong class="font-semibold text-light-on-surface">No interest.</strong> Your balance does not earn interest, return or any benefit for being held.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">account_balance_wallet</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty"><strong class="font-semibold text-light-on-surface">Funding.</strong> You may load the wallet by UPI, net banking, NEFT/IMPS or a fund request to your Distributor. Loads are credited once we receive confirmed settlement, not when you initiate them.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">account_balance_wallet</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty"><strong class="font-semibold text-light-on-surface">Own funds only.</strong> You must load only from a bank account held in your own name and disclosed to us. Third-party loads may be frozen and returned to source.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">account_balance_wallet</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty"><strong class="font-semibold text-light-on-surface">Debits.</strong> We debit the wallet for the transaction value, applicable fees and taxes at the moment you confirm a transaction. Commission is credited as described in section 6.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">account_balance_wallet</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty"><strong class="font-semibold text-light-on-surface">Negative balance.</strong> If your wallet goes negative for any reason — a reversal, a chargeback, a duplicate credit or an error — you must clear it immediately. We may set off the amount against commission due to you, against your security deposit, or against balances in the network above you.</span>
+              </li>
+            </ul>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              We may place a hold on all or part of your balance while we investigate a suspected fraudulent, disputed or non-compliant transaction, or where a Partner Bank, regulator or law-enforcement agency directs us to.
+            </p>
+          </section>
+
+          <!-- Clause 05 -->
+          <section id="services" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">5. How the Services work</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              You initiate a transaction; a Partner Bank or Operator performs it. We pass on the result we receive. A transaction is only complete when the Partner Bank or Operator confirms it as successful — not when your screen shows a request as submitted.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+              <div class="bg-light-surface-container-low border border-light-outline-variant/60 rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Availability</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Services depend on systems we do not own. Bank downtime, NPCI maintenance, operator outages and connectivity loss will interrupt Services. Platform uptime excludes Partner Bank availability.
+                </p>
+              </div>
+              <div class="bg-light-surface-container-low border border-light-outline-variant/60 rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Limits</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Per-transaction, daily and monthly limits apply to each Service and tier, set by us, Partner Banks and regulation. We may lower limits at any time based on transaction pattern, KYC or risk score.
+                </p>
+              </div>
+              <div class="bg-light-surface-container-low border border-light-outline-variant/60 rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">AEPS &amp; biometrics</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Use a registered STQC-certified device. Capture the Customer&#39;s fingerprint live, in their presence, with informed consent, for that single transaction only. Never store, cache, or replay biometric data.
+                </p>
+              </div>
+            </div>
+            <div class="rounded-md bg-warning-amber-soft border border-warning-amber/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-warning-amber shrink-0" aria-hidden="true">receipt_long</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-warning-amber">Give the Customer a receipt</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                  For every transaction you must show the Customer the outcome and, on request, provide a printed or digital receipt with the transaction ID. Disputes are far harder to resolve without it, and refusal to provide a receipt is a breach of these terms.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 06 -->
+          <section id="commission" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">6. Commission, fees and taxes</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Your commission slab for each Service is shown in your dashboard. Slabs are indicative and may be revised by us at any time, including with retrospective effect where a Partner Bank or Operator revises the underlying rate paid to us.
+            </p>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">payments</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Commission accrues only on <strong class="font-semibold text-light-on-surface">successful</strong> transactions. Failed and reversed transactions earn nothing, and any commission already credited on them will be recovered.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">payments</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Distributors and Super Distributors earn an override on transactions performed by the network below them, at the rate configured for their tier.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">payments</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Fees, convenience charges and taxes are debited at the time of the transaction and are shown before you confirm.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">payments</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">GST, TDS and any other tax applies as required by law. We will deduct TDS where the law requires it and issue the corresponding certificate. You are responsible for your own tax registration, filing and liability.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">payments</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">We may adjust, withhold or claw back commission that arose from a failed, reversed, disputed, duplicated, fraudulent or non-compliant transaction, or from a system error.</span>
+              </li>
+            </ul>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Payouts to your bank account are made through Redeem &amp; Payout, subject to your KYC being current, your wallet being non-negative and no investigation being open on your account.
+            </p>
+          </section>
+
+          <!-- Clause 07 -->
+          <section id="network" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">7. If you onboard other partners</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Distributors and Super Distributors may onboard and manage partners below them. If you do:</p>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">group_add</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">You must carry out KYC honestly and must not onboard a partner you know or suspect to be fronting for someone else.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">group_add</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">You are responsible for training your network on these terms, on limits, and on Customer consent for AEPS.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">group_add</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">You must not promise commission, income, territory or exclusivity beyond what is configured in your dashboard, and you must not describe SmartEdge as a scheme offering guaranteed or passive income.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">group_add</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">You must not charge your network a joining fee, deposit or recruitment charge in our name without our written approval.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-green shrink-0" aria-hidden="true">group_add</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">You remain liable for negative balances and recoveries arising in the network you onboarded, and we may set these off against your commission.</span>
+              </li>
+            </ul>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              A relationship with us is non-exclusive. Appointing you at any tier gives you no territorial monopoly, no minimum business guarantee, and no right to compensation if we appoint another partner nearby.
+            </p>
+          </section>
+
+          <!-- Clause 08 -->
+          <section id="prohibited" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">8. What you must not do</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">You must not use the platform to:</p>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-gutter-sm">
+              <li class="flex items-start gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-refund-red shrink-0" aria-hidden="true">block</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Launder money, finance terrorism, process proceeds of crime, or structure transactions to avoid thresholds.</span>
+              </li>
+              <li class="flex items-start gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-refund-red shrink-0" aria-hidden="true">block</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Transact for a Customer who refuses identification where required, or who is on a sanctions or watch list.</span>
+              </li>
+              <li class="flex items-start gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-refund-red shrink-0" aria-hidden="true">block</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Transact on your own behalf disguised as Customer activity, or run round-trip transactions to farm commission.</span>
+              </li>
+              <li class="flex items-start gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-refund-red shrink-0" aria-hidden="true">block</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Charge a Customer more than the amount displayed, or levy an undisclosed charge in our name.</span>
+              </li>
+              <li class="flex items-start gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-refund-red shrink-0" aria-hidden="true">block</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Deal in cryptocurrency, gambling, betting, lottery, unlicensed forex, or any activity prohibited under Indian law.</span>
+              </li>
+              <li class="flex items-start gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-refund-red shrink-0" aria-hidden="true">block</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Copy, scrape, decompile, resell, sublicense or white-label the platform or our APIs without written permission.</span>
+              </li>
+              <li class="flex items-start gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-refund-red shrink-0" aria-hidden="true">block</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Use bots, emulators, rooted devices, virtual biometrics or any tool that spoofs a Customer&#39;s presence or fingerprint.</span>
+              </li>
+              <li class="flex items-start gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-refund-red shrink-0" aria-hidden="true">block</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Represent yourself as a bank, a banking correspondent we have not appointed you to, or an employee of SmartEdge.</span>
+              </li>
+            </ul>
+            <div class="rounded-md bg-refund-red-soft border border-refund-red/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-refund-red shrink-0" aria-hidden="true">fingerprint</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-refund-red">Biometric misuse ends the relationship</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                  Capturing a fingerprint without the Customer present, storing or replaying biometric data, or using a silicone or synthetic fingerprint is treated as fraud. We will terminate your account immediately, forfeit unpaid commission, report the matter to the Partner Bank, NPCI, UIDAI and the police, and cooperate fully with any prosecution.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 09 & 10 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <section id="disputes" class="scroll-mt-24 h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-sm">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">9. Transaction disputes</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                Raise a dispute from your dashboard, quoting the transaction ID, within <strong class="font-semibold text-light-on-surface">7 days</strong> of the transaction. Late disputes may be rejected by the Partner Bank regardless of merit.
+              </p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                We log the dispute and share the outcome decided by the Partner Bank or Operator. Where a Customer raises a chargeback, the amount may be debited from your wallet pending outcome. Reversal rules are set out in our <strong class="font-semibold text-light-primary">Refund Policy</strong>.
+              </p>
+            </section>
+
+            <section id="suspension" class="scroll-mt-24 h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-sm">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">10. Suspension and termination</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                We may suspend or terminate your account, freeze your wallet, or withdraw any Service immediately if you breach these terms, if KYC is incomplete or false, if directed by a bank or regulator, if dormant for 6+ months, or if your dispute rate is above norm.
+              </p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                You may close your account at any time by writing to us. Termination for fraud forfeits unpaid commission; otherwise undisputed balances are paid out after settling dues and holding back for chargebacks.
+              </p>
+            </section>
+          </div>
+
+          <!-- Clause 11 -->
+          <section id="ip" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">11. Our intellectual property</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              The SmartEdge name, logo, the dashboard, SmartGateway, SmartWallet and everything we publish are our property or licensed to us. Nothing in these terms transfers ownership to you.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              While your account is active you may use our brand only in the form and manner we approve, at your counter, to identify the Services you offer. You must stop using it entirely on termination. Marks of Partner Banks, NPCI, UPI, RuPay, BBPS, operators and billers belong to them.
+            </p>
+          </section>
+
+          <!-- Clause 12 -->
+          <section id="liability" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">12. Disclaimers and limitation of liability</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              The platform is provided on an &#34;as is&#34; and &#34;as available&#34; basis. To the fullest extent permitted by law, we exclude all warranties not expressly stated here, including uninterrupted availability and fitness for a particular purpose.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">We are not liable for:</p>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">chevron_right</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Acts, omissions, downtime, decisions or failures of a Partner Bank, Operator, biller, airline or aggregator.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">chevron_right</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Loss caused by your own error — a wrong beneficiary account, a wrong number, a wrong amount, or a transaction you performed for a Customer who deceived you.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">chevron_right</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Loss caused by sharing your credentials or biometric device, or indirect, incidental, special, punitive or consequential loss.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">chevron_right</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Events beyond our reasonable control, including regulatory change, network outage, power failure, strike, riot, flood, fire, epidemic or act of God.</span>
+              </li>
+            </ul>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Where we are found liable despite the above, our total aggregate liability to you for all claims in any 12-month period is limited to the <strong class="font-semibold text-light-on-surface">total commission we paid you in the 3 months immediately preceding the event</strong>, or ₹10,000, whichever is lower.
+            </p>
+            <div class="rounded-md bg-info-blue-soft border border-info-blue/20 p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-info-blue shrink-0" aria-hidden="true">info</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-info-blue">This limit does not apply everywhere</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                  Nothing here excludes liability that cannot be excluded under Indian law, including liability for fraud or wilful misconduct on our part.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Clause 13 & 14 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <section id="indemnity" class="scroll-mt-24 h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-sm">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">13. Indemnity</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                You will indemnify and hold us, our directors, employees and Partner Banks harmless against any claim, loss, penalty, regulatory action or reasonable legal cost arising from your breach of these terms, your fraud or negligence, your misuse of Customer data or biometrics, your tax defaults, or any claim brought by a Customer you served.
+              </p>
+            </section>
+
+            <section id="changes" class="scroll-mt-24 h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-sm">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">14. Changes to these terms</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                We may amend these terms at any time. The current version always sits at this URL with its effective date at the top. Where a change materially affects you, we will notify you in your dashboard or by email or SMS. Continuing to use the platform after a change means you accept it.
+              </p>
+            </section>
+          </div>
+
+          <!-- Clause 15 -->
+          <section id="law" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">15. Governing law and disputes with us</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              These terms are governed by the laws of India. Subject to the arbitration process below, the courts at <strong class="font-semibold text-light-on-surface">Mumbai, Maharashtra</strong> have exclusive jurisdiction.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Before going to court, both of us will try in good faith to settle any dispute within 30 days of written notice. If that fails, the dispute will be referred to arbitration by a sole arbitrator under the Arbitration and Conciliation Act, 1996. The seat and venue is Mumbai and the language is English. The arbitrator&#39;s award is final and binding. This does not stop either of us from seeking urgent interim relief from a court, or us from recovering a negative balance.
+            </p>
+          </section>
+
+          <!-- Clause 16: Contact and Grievances -->
+          <section id="contact" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">16. Contact and grievances</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              For anything about these terms or your account — a question, a request, or a complaint — start here.
+            </p>
+
+            <div class="rounded-xl bg-brand-green-deep text-light-on-primary p-gutter-lg emerald-glow-shadow flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-primary">Grievance Officer — SmartEdge</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary">48h Acknowledgement</span>
+              </div>
+              <dl class="grid grid-cols-1 sm:grid-cols-12 gap-y-gutter-sm gap-x-gutter-md">
+                <dt data-design-text-token="label-md" class="sm:col-span-3 font-label text-label-md text-brand-mint-soft">Company</dt>
+                <dd data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-primary">SMARTEDGE DIGITAL PRIVATE LIMITED</dd>
+
+                <dt data-design-text-token="label-md" class="sm:col-span-3 font-label text-label-md text-brand-mint-soft">Address</dt>
+                <dd data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-primary">5010, 3rd Floor, Rustomjee Eaze Zone Mall, Goregaon-Mulund Link Road, Goregaon West, Mumbai – 400062</dd>
+
+                <dt data-design-text-token="label-md" class="sm:col-span-3 font-label text-label-md text-brand-mint-soft">Email</dt>
+                <dd data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-primary">info@smartedgepay.com</dd>
+
+                <dt data-design-text-token="label-md" class="sm:col-span-3 font-label text-label-md text-brand-mint-soft">Phone</dt>
+                <dd data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-primary tabular-nums">+91-7028004548</dd>
+
+                <dt data-design-text-token="label-md" class="sm:col-span-3 font-label text-label-md text-brand-mint-soft">Hours</dt>
+                <dd data-design-text-token="body-md" class="sm:col-span-9 font-body text-body-md text-light-on-primary">Mon–Sat, 10:00–18:00 IST</dd>
+              </dl>
+            </div>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              We acknowledge within <strong class="font-semibold text-light-on-surface">48 hours</strong> and respond within <strong class="font-semibold text-light-on-surface">30 days</strong>. If you are not satisfied with our response, you may complain to the <strong class="font-semibold text-light-on-surface">Data Protection Board of India</strong>.
+            </p>
+          </section>
+
+          <!-- Sibling Legal Documents -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch pt-gutter-sm">
+            <a href="privacy-policy.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow hover:border-brand-green transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Related</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Privacy Policy</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">What we collect, why we hold it, how Aadhaar and biometric data are handled, and your rights under the DPDP Act.</p>
+            </a>
+
+            <a href="refund-policy.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg ambient-card-shadow hover:border-brand-green transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Related</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Refund Policy</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">When money comes back, how long a reversal takes, and what to do about a pending or failed transaction.</p>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant/60 pt-gutter-xl pb-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <a href="#top" class="flex items-center gap-gutter-sm">
+              <img src="assets/images/smartedge-logo.webp" alt="SmartEdge — Fast, Secure, Smart Payments" width="416" height="128" class="h-11 sm:h-[52px] w-auto object-contain" loading="lazy" decoding="async">
+            </a>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+              Welcome to <strong class="font-semibold text-light-on-surface">SmartEdge</strong>, your trusted fintech partner for secure and innovative financial solutions. We simplify operations, enhance customer experiences, and help businesses grow with confidence.
+            </p>
+            <ul class="flex flex-col gap-gutter-xs text-light-on-surface-variant">
+              <li><span data-design-text-token="body-sm" class="font-body text-body-sm"><strong class="font-semibold text-light-on-surface">Mobile:</strong> +91-7028004548</span></li>
+              <li><span data-design-text-token="body-sm" class="font-body text-body-sm"><strong class="font-semibold text-light-on-surface">Email:</strong> info@smartedgepay.com</span></li>
+              <li><span data-design-text-token="body-sm" class="font-body text-body-sm"><strong class="font-semibold text-light-on-surface">Address:</strong> 5010, 3rd Floor, Rustomjee Eaze Zone Mall, Goregaon-Mulund Link Road, Goregaon West, Mumbai – 400062</span></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2 lg:col-start-7 flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Services</h4>
+            <a href="index.html#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">AEPS</span></a>
+            <a href="index.html#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Recharge &amp; DTH</span></a>
+            <a href="index.html#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Bill Payments</span></a>
+            <a href="index.html#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">SmartGateway</span></a>
+          </div>
+
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Partners</h4>
+            <a href="index.html#model" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Retailer</span></a>
+            <a href="index.html#model" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Distributor</span></a>
+            <a href="index.html#model" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Super Distributor</span></a>
+            <a href="index.html#reviews" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Reviews</span></a>
+          </div>
+
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Support</h4>
+            <a href="terms-conditions.html" class="font-label text-label-lg text-light-primary"><span data-design-text-token="label-lg">Terms &amp; Conditions</span></a>
+            <a href="privacy-policy.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Privacy Policy</span></a>
+            <a href="refund-policy.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Refund Policy</span></a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-md border-t border-light-outline-variant/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm sm:gap-gutter-md text-light-on-surface-variant">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">© 2026 SmartEdge Digital Private Limited. All rights reserved.</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Made in India</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

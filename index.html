@@ -1,21 +1,805 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BizIndiapay — India's Instant Payment & Payout Infrastructure</title>
-    <meta name="description" content="RBI-compliant B2B payment gateway, 24x7 payouts, and retail fintech infrastructure built for Indian businesses." />
-    <meta property="og:title" content="BizIndiapay — India's Instant Payment & Payout Infrastructure" />
-    <meta property="og:description" content="Accept UPI, RuPay Credit, cards, and netbanking with 99.95% success rates—and settle bulk vendor or salary payouts 24x7 via IMPS, NEFT, and RTGS." />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@700;800&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet" />
-  </head>
-  <body class="bg-light-surface text-light-on-surface font-body antialiased">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/webp" href="assets/images/smartedge-icon.webp">
+  <title>SmartEdge — India&#39;s All-in-One Fintech Platform</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-brand-mint-soft selection:text-light-primary">
+  <div class="min-h-screen flex flex-col">
 
+        <!-- Top Site Navigation -->
+    <nav class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md lg:gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-md" aria-label="SmartEdge home">
+          <img src="assets/images/smartedge-logo.webp" alt="SmartEdge — Fast, Secure, Smart Payments" width="416" height="128" class="h-10 sm:h-12 w-auto object-contain" loading="eager" fetchpriority="high" decoding="async">
+        </a>
+
+        <div class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#services" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="#model" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Partner Tiers</span>
+          </a>
+          <a href="#why" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Why Us</span>
+          </a>
+          <a href="#how" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">How it Works</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#join" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-md bg-brand-mint-soft text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a Partner</span>
+          </a>
+          <a href="https://www.smartedgepay.com/login" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md lg:px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary hover:bg-brand-green-deep transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Login</span>
+          </a>
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobileDrawer" class="hidden lg:hidden border-t border-light-outline-variant/60 bg-light-surface-container-lowest px-gutter-md py-gutter-md flex-col gap-gutter-sm">
+        <a href="#services" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">Services</span></a>
+        <a href="#model" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">Partner Tiers</span></a>
+        <a href="#why" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">Why Us</span></a>
+        <a href="#how" class="py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary"><span data-design-text-token="label-lg">How it Works</span></a>
+        <a href="#join" class="mt-gutter-xs inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-md bg-brand-mint-soft text-light-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a Partner</span>
+        </a>
+      </div>
+    </nav>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <header id="top" class="relative overflow-hidden border-b border-light-outline-variant/50 bg-light-surface">
+        <!-- Subtle organic mint wave flourish -->
+        <svg class="pointer-events-none absolute inset-x-0 bottom-0 w-full h-40 text-brand-mint-soft opacity-80" viewBox="0 0 1440 160" fill="none" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 96C240 144 480 32 720 72C960 112 1200 144 1440 64V160H0V96Z" fill="currentColor"></path>
+        </svg>
+
+        <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center py-gutter-md">
+            <!-- Left Copy Column -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+              <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-brand-mint-soft border border-light-secondary-container text-light-primary">
+                <span class="w-2 h-2 rounded-full bg-brand-green" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">India&#39;s all-in-one fintech platform</span>
+              </div>
+
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+                Turn your shop into a <span class="text-light-primary">full digital service point.</span>
+              </h1>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+                AEPS, recharges and bill payments — one wallet, one login, instant settlement, and India&#39;s most rewarding commissions for retailers, distributors and super distributors.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <a href="#join" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary transition-colors duration-state-change ease-state-change emerald-glow-shadow">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a partner</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="#services" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore services</span>
+                </a>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">bolt</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Instant settlement</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">fingerprint</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">AEPS with fingerprint</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">support_agent</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">24×7 support</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Interactive Platform Preview -->
+            <div class="lg:col-span-6">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
+                <!-- Preview Top Bar -->
+                <div class="flex items-center justify-between gap-gutter-md pb-gutter-sm border-b border-light-outline-variant/60">
+                  <div class="flex items-center gap-gutter-sm">
+                    <div class="w-8 h-8 rounded-md bg-brand-green flex items-center justify-center text-light-on-primary">
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M5 13.5L11.5 5H18L12.5 11.5H19L10.5 19H5L9.5 13.5H5Z" fill="currentColor"></path>
+                      </svg>
+                    </div>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">SmartEdge Wallet</span>
+                  </div>
+                  <div class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-green-soft text-success-green">
+                    <span class="w-2 h-2 rounded-full bg-brand-green" aria-hidden="true"></span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Auto-settlement ON</span>
+                  </div>
+                </div>
+
+                <!-- Main Balance Banner -->
+                <div class="rounded-lg bg-brand-green-deep text-light-on-primary p-gutter-lg flex items-center justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-brand-mint-soft">Available balance</span>
+                    <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg tabular-nums">₹ 8,42,610</span>
+                  </div>
+                  <div class="flex flex-col items-end gap-gutter-xs">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-mint-soft">Success Rate</span>
+                    <span data-design-text-token="headline-md" class="font-headline text-headline-md tabular-nums text-brand-green-bright">99.2%</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-brand-mint-soft">Settles &lt; 2s</span>
+                  </div>
+                </div>
+
+                <!-- UPI & Payout Split Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                  <div class="rounded-md bg-brand-mint-soft border border-light-secondary-container p-gutter-md flex items-center justify-between">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">UPI Collections</span>
+                      <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">₹ 4.82L</span>
+                    </div>
+                    <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+                      <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">qr_code_2</span>
+                    </div>
+                  </div>
+
+                  <div class="rounded-md bg-warning-amber-soft border border-light-outline-variant/40 p-gutter-md flex items-center justify-between">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-warning-amber">IMPS Payouts</span>
+                      <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">₹ 3.96L</span>
+                    </div>
+                    <div class="w-10 h-10 rounded-md bg-light-surface-container-lowest text-warning-amber flex items-center justify-center">
+                      <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">north_east</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Live Activity Rows -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low">
+                    <div class="flex items-center gap-gutter-sm">
+                      <div class="w-8 h-8 rounded-full bg-success-green-soft text-success-green flex items-center justify-center">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">south_west</span>
+                      </div>
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">UPI Payment · BBPS Bill</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Just now · Instant credit</span>
+                      </div>
+                    </div>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-success-green tabular-nums">+₹ 2,000</span>
+                  </div>
+
+                  <div class="flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low">
+                    <div class="flex items-center gap-gutter-sm">
+                      <div class="w-8 h-8 rounded-full bg-warning-amber-soft text-warning-amber flex items-center justify-center">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+                      </div>
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">IMPS Payout · Beneficiary</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1 min ago · Settled</span>
+                      </div>
+                    </div>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-warning-amber tabular-nums">−₹ 12,500</span>
+                  </div>
+                </div>
+
+                <!-- Service Quick Strip -->
+                <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant/60">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Customer → SmartEdge → Beneficiary</span>
+                  <div class="flex items-center gap-gutter-xs">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface">UPI</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface">AEPS</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface">BBPS</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface">Travel</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Partners Strip -->
+      <section id="partners" class="bg-light-surface-container-lowest border-b border-light-outline-variant/60 py-gutter-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col items-center gap-gutter-md text-center">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">
+            Powered by India&#39;s payment networks &amp; operators
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/70 text-light-on-surface">RuPay</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/70 text-light-on-surface">AEPS · NPCI</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/70 text-light-on-surface">BBPS</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/70 text-light-on-surface">Airtel</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/70 text-light-on-surface">Jio</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/70 text-light-on-surface">Vi</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/70 text-light-on-surface">BSNL</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/70 text-light-on-surface">Tata Play</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/70 text-light-on-surface">Dish TV</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/70 text-light-on-surface">LIC</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Representative of the networks, operators and billers served through the SmartEdge platform.
+          </p>
+        </div>
+      </section>
+
+      <!-- Stats Bar -->
+      <section class="py-gutter-xl bg-light-surface-container-low border-b border-light-outline-variant/60">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-xs ambient-card-shadow">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary tabular-nums">3,000+</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Active partners</span>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-xs ambient-card-shadow">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary tabular-nums">₹ 300 Cr+</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Transactions processed</span>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-xs ambient-card-shadow">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary tabular-nums">15+</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Services in one app</span>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-xs ambient-card-shadow">
+            <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary tabular-nums">99.9%</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Platform uptime</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="py-gutter-xl">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl py-gutter-md">
+          <div class="flex flex-col items-center text-center gap-gutter-sm max-w-2xl mx-auto">
+            <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-brand-mint-soft text-light-primary">
+              One platform, every service
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+              Everything your customers ask for, <span class="text-light-primary">in one login.</span>
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Offer the services your neighbourhood needs every day — and earn a commission on each one.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-11 h-11 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">fingerprint</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">AEPS Withdrawal</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Aadhaar-based cash withdrawal and balance enquiry with fingerprint.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-11 h-11 rounded-md bg-warning-amber-soft text-warning-amber flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">smartphone</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Mobile Recharge</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Prepaid and postpaid recharges for every operator, in seconds.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-11 h-11 rounded-md bg-info-blue-soft text-info-blue flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">live_tv</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">DTH Recharge</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Instant top-ups for all major DTH and cable providers.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-11 h-11 rounded-md bg-refund-red-soft text-refund-red flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">receipt_long</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Bill Payments (BBPS)</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Electricity, gas, water, broadband and more via BBPS.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-11 h-11 rounded-md bg-info-blue-soft text-info-blue flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">credit_card</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Credit Card Bill Pay</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Let customers clear any credit card bill, instantly and securely.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-11 h-11 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified_user</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">LIC &amp; Insurance</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Collect LIC premiums and insurance payments hassle-free.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-11 h-11 rounded-md bg-warning-amber-soft text-warning-amber flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">flight_takeoff</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Flight Booking</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Book domestic flights for your customers and earn on every ticket.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-11 h-11 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance_wallet</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">CMS Collection</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Cash management and loan-EMI collection for lending partners.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Partner Tiers Section -->
+      <section id="model" class="py-gutter-xl bg-light-surface-container-low border-y border-light-outline-variant/60">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl py-gutter-md">
+          <div class="flex flex-col items-center text-center gap-gutter-sm max-w-2xl mx-auto">
+            <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-brand-mint-soft text-light-primary">
+              Grow with us
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+              One network. <span class="text-light-primary">Three ways to earn.</span>
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Join at the level that fits your ambition — and earn not just on your own transactions, but on the network you build beneath you.
+            </p>
+          </div>
+
+          <!-- Network Flow Summary -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col items-center text-center gap-gutter-sm ambient-card-shadow">
+            <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-info-blue-soft text-info-blue">Retailer</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-brand-mint-soft text-light-primary">Distributor</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">arrow_forward</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg px-gutter-md py-gutter-xs rounded-full bg-warning-amber-soft text-warning-amber">Super Distributor</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+              Customers transact at the <strong class="font-semibold text-light-on-surface">Retailer</strong>. Commission is shared upward — the <strong class="font-semibold text-light-on-surface">Distributor</strong> and <strong class="font-semibold text-light-on-surface">Super Distributor</strong> earn an override on every transaction in their network.
+            </p>
+          </div>
+
+          <!-- 3 Tier Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Retailer -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg ambient-card-shadow">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-info-blue-soft text-info-blue">Entry Tier</span>
+                  <div class="w-10 h-10 rounded-md bg-info-blue-soft text-info-blue flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">storefront</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Retailer</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">The face of SmartEdge in your locality — the shop or counter that serves customers directly.</p>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm">
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Offer every service to walk-in customers</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Earn commission on each transaction</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Instant settlement to your wallet</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Free onboarding &amp; same-day KYC</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded-md bg-light-surface-container-low px-gutter-md py-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">You earn from: <strong class="font-semibold text-light-on-surface">your own transactions</strong></span>
+                </div>
+                <a href="#join" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-md bg-brand-mint-soft text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a Retailer</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Distributor (Featured) -->
+            <article class="h-full bg-brand-green-deep text-light-on-primary rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg emerald-glow-shadow">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary">Growth Tier · Popular</span>
+                  <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">groups</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Distributor</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-brand-mint-soft text-pretty">Build and manage a network of retailers across your city, and earn from all of them.</p>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm">
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green-bright" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary">Onboard &amp; manage your own retailers</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green-bright" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary">Set retailer commission slabs</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green-bright" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary">Override earnings on every retailer sale</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green-bright" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary">Fund &amp; monitor your network in real time</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green-bright" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary">Dedicated relationship manager</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded-md bg-light-primary px-gutter-md py-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-brand-mint-soft">You earn from: <strong class="font-semibold text-light-on-primary">your sales + your retailers</strong></span>
+                </div>
+                <a href="#join" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-primary hover:bg-brand-mint-soft transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a Distributor</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Super Distributor -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg ambient-card-shadow">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-warning-amber-soft text-warning-amber">Scale Tier</span>
+                  <div class="w-10 h-10 rounded-md bg-warning-amber-soft text-warning-amber flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">hub</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Super Distributor</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Lead a region. Appoint distributors, expand across districts, and earn on the entire chain.</p>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm">
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Appoint &amp; manage multiple distributors</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Highest commission slabs on the platform</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Override on your whole multi-tier network</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Regional territory &amp; branding support</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Priority onboarding &amp; API access</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded-md bg-light-surface-container-low px-gutter-md py-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">You earn from: <strong class="font-semibold text-light-on-surface">the entire network below you</strong></span>
+                </div>
+                <a href="#join" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-md bg-brand-mint-soft text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a Super Distributor</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why SmartEdge Section -->
+      <section id="why" class="py-gutter-xl">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl py-gutter-md">
+          <div class="flex flex-col items-center text-center gap-gutter-sm max-w-2xl mx-auto">
+            <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-brand-mint-soft text-light-primary">
+              Why SmartEdge
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+              Built for partners who <span class="text-light-primary">want to grow.</span>
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              The tools, the margins and the support to turn any shop into a thriving digital business.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-10 h-10 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">bolt</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Instant settlement</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Commission and payouts land in your wallet the moment a transaction clears — no waiting.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-10 h-10 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">currency_rupee</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Highest commissions</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Some of the best margins in the market on every service, across every category and tier.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-10 h-10 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">shield</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Bank-grade security</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Encrypted transactions, two-factor login and continuous monitoring keep every rupee safe.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-10 h-10 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">wallet</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">One wallet, all services</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Fund once and use it everywhere — no separate balances, no juggling between apps.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-10 h-10 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">chat</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">24×7 human support</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Real people on call and chat, every day of the year, in your language.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm ambient-card-shadow">
+              <div class="w-10 h-10 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">task_alt</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Free &amp; quick onboarding</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Sign up, complete a simple KYC and start transacting the same day — no setup fee.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works Section -->
+      <section id="how" class="py-gutter-xl bg-brand-green-deep text-light-on-primary">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl py-gutter-md">
+          <div class="flex flex-col items-center text-center gap-gutter-sm max-w-2xl mx-auto">
+            <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary">
+              Get started
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-primary text-balance">
+              Up and earning in three steps.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full bg-light-surface-container-lowest text-light-on-surface rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <div class="w-10 h-10 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">person_add</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Step 1</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Create your account</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Register free and complete a quick KYC. Your SmartEdge dashboard is ready the same day.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest text-light-on-surface rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <div class="w-10 h-10 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">add_card</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Step 2</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Load your wallet</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Add funds instantly through UPI, net-banking or a fund request to your distributor.</p>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest text-light-on-surface rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <div class="w-10 h-10 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">trending_up</span>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Step 3</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Start earning</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Offer any service to your customers and watch your commission grow with every transaction.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section id="reviews" class="py-gutter-xl">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl py-gutter-md">
+          <div class="flex flex-col items-center text-center gap-gutter-sm max-w-2xl mx-auto">
+            <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-brand-mint-soft text-light-primary">
+              Loved across India
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+              Partners who <span class="text-light-primary">grew with us.</span>
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md ambient-card-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-warning-amber" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                  &#34;AEPS alone doubled my shop&#39;s daily footfall. Settlement is instant and support actually picks up the phone.&#34;
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/60">
+                <div class="w-10 h-10 rounded-full bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">RK</span>
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rajesh Kumar</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Retailer · Lucknow</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md ambient-card-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-warning-amber" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                  &#34;I moved up from retailer to distributor and now manage 40 shops. The override earnings changed my income completely.&#34;
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/60">
+                <div class="w-10 h-10 rounded-full bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">SP</span>
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Sunita Patel</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Distributor · Surat</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md ambient-card-shadow">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-warning-amber" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                  &#34;As a super distributor across two districts, the reporting and margins are the best I&#39;ve worked with. Onboarding was quick and free.&#34;
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/60">
+                <div class="w-10 h-10 rounded-full bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">MA</span>
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Mohammed Arif</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Super Distributor · Hyderabad</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA Banner -->
+      <section id="join" class="py-gutter-xl">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg">
+          <div class="relative overflow-hidden rounded-xl bg-brand-green-deep text-light-on-primary p-gutter-xl text-center flex flex-col items-center gap-gutter-lg emerald-glow-shadow">
+            <svg class="pointer-events-none absolute inset-x-0 bottom-0 w-full h-24 text-brand-green opacity-30" viewBox="0 0 1200 100" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 60C300 100 600 10 900 50C1050 70 1140 80 1200 40V100H0V60Z" fill="currentColor"></path>
+            </svg>
+            <h2 data-design-text-token="display-lg" class="relative font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+              Ready to build your <span class="text-brand-green-bright">digital business?</span>
+            </h2>
+            <p data-design-text-token="body-md" class="relative font-body text-body-md text-brand-mint-soft max-w-prose text-pretty">
+              Join thousands of retailers, distributors and super distributors earning more every day with SmartEdge. It&#39;s free to start.
+            </p>
+            <div class="relative flex flex-wrap items-center justify-center gap-gutter-md">
+              <a href="https://www.smartedgepay.com/login" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a Partner</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="tel:+917028004548" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-primary hover:bg-brand-mint-soft transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Talk to Sales</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant/60 pt-gutter-xl pb-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <a href="#top" class="flex items-center gap-gutter-sm">
+              <img src="assets/images/smartedge-logo.webp" alt="SmartEdge — Fast, Secure, Smart Payments" width="416" height="128" class="h-11 sm:h-[52px] w-auto object-contain" loading="lazy" decoding="async">
+            </a>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+              Welcome to <strong class="font-semibold text-light-on-surface">SmartEdge</strong>, your trusted fintech partner for secure and innovative financial solutions. We simplify operations, enhance customer experiences, and help businesses grow with confidence.
+            </p>
+            <ul class="flex flex-col gap-gutter-xs text-light-on-surface-variant">
+              <li>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm"><strong class="font-semibold text-light-on-surface">Mobile:</strong> +91-7028004548</span>
+              </li>
+              <li>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm"><strong class="font-semibold text-light-on-surface">Email:</strong> info@smartedgepay.com</span>
+              </li>
+              <li>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm"><strong class="font-semibold text-light-on-surface">Address:</strong> 5010, 3rd Floor, Rustomjee Eaze Zone Mall, Goregaon-Mulund Link Road, Goregaon West, Mumbai – 400062</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2 lg:col-start-7 flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Services</h4>
+            <a href="#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">AEPS</span></a>
+            <a href="#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Recharge &amp; DTH</span></a>
+            <a href="#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Bill Payments</span></a>
+            <a href="#services" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">SmartGateway</span></a>
+          </div>
+
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Partners</h4>
+            <a href="#model" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Retailer</span></a>
+            <a href="#model" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Distributor</span></a>
+            <a href="#model" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Super Distributor</span></a>
+            <a href="#reviews" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Reviews</span></a>
+          </div>
+
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Support</h4>
+            <a href="terms-conditions.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Terms &amp; Conditions</span></a>
+            <a href="privacy-policy.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Privacy Policy</span></a>
+            <a href="refund-policy.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary"><span data-design-text-token="body-md">Refund Policy</span></a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-md border-t border-light-outline-variant/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm sm:gap-gutter-md text-light-on-surface-variant">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">© 2026 SmartEdge Digital Private Limited. All rights reserved.</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Made in India</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
