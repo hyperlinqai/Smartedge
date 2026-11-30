@@ -63,148 +63,219 @@
 
     <main class="flex-1">
       <!-- Hero Section -->
-      <header id="top" class="relative overflow-hidden border-b border-light-outline-variant/50 bg-light-surface">
-        <!-- Subtle organic mint wave flourish -->
-        <svg class="pointer-events-none absolute inset-x-0 bottom-0 w-full h-40 text-brand-mint-soft opacity-80" viewBox="0 0 1440 160" fill="none" preserveAspectRatio="none" aria-hidden="true">
+      <header id="top" class="relative overflow-hidden border-b border-light-outline-variant/50 bg-gradient-to-br from-light-surface via-light-surface-container-lowest to-brand-mint-soft/70">
+        <!-- Subtle organic mint wave flourishes -->
+        <svg class="pointer-events-none absolute inset-x-0 bottom-0 w-full h-44 text-brand-mint-soft opacity-90" viewBox="0 0 1440 160" fill="none" preserveAspectRatio="none" aria-hidden="true">
           <path d="M0 96C240 144 480 32 720 72C960 112 1200 144 1440 64V160H0V96Z" fill="currentColor"></path>
         </svg>
+        <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-brand-green-bright/10 blur-3xl" aria-hidden="true"></div>
 
         <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center py-gutter-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center py-gutter-sm lg:py-gutter-md">
             <!-- Left Copy Column -->
             <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
-              <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-brand-mint-soft border border-light-secondary-container text-light-primary">
+              <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-brand-mint-soft border border-brand-green/40 text-light-primary">
                 <span class="w-2 h-2 rounded-full bg-brand-green" aria-hidden="true"></span>
                 <span data-design-text-token="label-md" class="font-label text-label-md">India&#39;s all-in-one fintech platform</span>
               </div>
 
-              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
-                Turn your shop into a <span class="text-light-primary">full digital service point.</span>
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-[42px] md:leading-[48px] md:tracking-[-0.5px] font-bold text-light-on-surface text-balance">
+                One Platform for<br>
+                <span class="text-light-primary relative inline-block pb-2">
+                  All Financial &amp; Digital Services
+                  <svg class="pointer-events-none absolute left-0 bottom-0 w-full h-2.5 text-[#F59E0B]" viewBox="0 0 320 12" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M2 8.5C86 2.5 210 1.5 318 6.5" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"></path>
+                  </svg>
+                </span>
               </h1>
 
-              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
-                AEPS, recharges and bill payments — one wallet, one login, instant settlement, and India&#39;s most rewarding commissions for retailers, distributors and super distributors.
+              <p data-design-text-token="body-md" class="font-body text-body-md md:text-[16px] md:leading-[24px] text-light-on-surface-variant max-w-prose text-pretty">
+                Offer a wide range of essential financial and digital services to your customers, grow your business, and earn high commissions.
               </p>
 
               <div class="flex flex-wrap items-center gap-gutter-md">
-                <a href="#join" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary transition-colors duration-state-change ease-state-change emerald-glow-shadow">
+                <a href="#join" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-brand-green-deep transition-colors duration-state-change ease-state-change emerald-glow-shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green focus-visible:ring-offset-2">
                   <span data-design-text-token="label-lg" class="font-label text-label-lg">Become a partner</span>
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
-                <a href="#services" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
-                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore services</span>
+                <a href="#services" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-surface-container-lowest border border-light-primary text-light-primary hover:bg-brand-mint-soft transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green focus-visible:ring-offset-2">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore products</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
               </div>
 
-              <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm">
-                <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
-                  <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">bolt</span>
+              <!-- Hero Trust Strip -->
+              <div class="w-full pt-gutter-sm border-t border-light-outline-variant/50 flex flex-wrap items-center gap-x-gutter-lg gap-y-gutter-sm">
+                <div class="flex items-center gap-gutter-sm text-light-on-surface">
+                  <span class="w-8 h-8 rounded-full bg-brand-mint-soft text-brand-green flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+                  </span>
                   <span data-design-text-token="label-md" class="font-label text-label-md">Instant settlement</span>
                 </div>
-                <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
-                  <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">fingerprint</span>
+                <span class="hidden sm:inline-block w-px h-5 bg-light-outline-variant/60" aria-hidden="true"></span>
+                <div class="flex items-center gap-gutter-sm text-light-on-surface">
+                  <span class="w-8 h-8 rounded-full bg-brand-mint-soft text-brand-green flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">fingerprint</span>
+                  </span>
                   <span data-design-text-token="label-md" class="font-label text-label-md">AEPS with fingerprint</span>
                 </div>
-                <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
-                  <span class="material-symbols-outlined text-title-md text-brand-green" aria-hidden="true">support_agent</span>
+                <span class="hidden sm:inline-block w-px h-5 bg-light-outline-variant/60" aria-hidden="true"></span>
+                <div class="flex items-center gap-gutter-sm text-light-on-surface">
+                  <span class="w-8 h-8 rounded-full bg-brand-mint-soft text-brand-green flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+                  </span>
                   <span data-design-text-token="label-md" class="font-label text-label-md">24×7 support</span>
                 </div>
               </div>
             </div>
 
-            <!-- Right Interactive Platform Preview -->
+            <!-- Right Column: Digital Service Point Orbital Hub -->
             <div class="lg:col-span-6">
-              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg ambient-card-shadow flex flex-col gap-gutter-md">
-                <!-- Preview Top Bar -->
-                <div class="flex items-center justify-between gap-gutter-md pb-gutter-sm border-b border-light-outline-variant/60">
-                  <div class="flex items-center gap-gutter-sm">
-                    <div class="w-8 h-8 rounded-md bg-brand-green flex items-center justify-center text-light-on-primary">
-                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                        <path d="M5 13.5L11.5 5H18L12.5 11.5H19L10.5 19H5L9.5 13.5H5Z" fill="currentColor"></path>
-                      </svg>
-                    </div>
-                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">SmartEdge Wallet</span>
+              <!-- Desktop & Tablet Orbital View -->
+              <div class="hidden sm:block relative w-full max-w-[520px] aspect-square mx-auto">
+                <!-- Glowing Orbital Ring -->
+                <div class="absolute inset-[13%] rounded-full border-2 border-brand-green-bright/60 hero-orbit-ring pointer-events-none" aria-hidden="true"></div>
+                <div class="absolute inset-[20%] rounded-full bg-brand-mint-soft/45 pointer-events-none" aria-hidden="true"></div>
+
+                <!-- Center Shop: Your Shop Digital Service Point -->
+                <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[196px] flex flex-col items-center z-10">
+                  <!-- Signboard -->
+                  <div class="w-full rounded-lg bg-light-primary text-light-on-primary px-3 py-2 text-center shadow-md border border-brand-green-bright/40">
+                    <div class="font-headline text-[16px] leading-tight font-bold">Your Shop</div>
+                    <div class="font-label text-[11px] leading-tight text-brand-mint-soft">Digital Service Point</div>
                   </div>
-                  <div class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-green-soft text-success-green">
-                    <span class="w-2 h-2 rounded-full bg-brand-green" aria-hidden="true"></span>
-                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Auto-settlement ON</span>
-                  </div>
+                  <!-- Storefront Illustration SVG -->
+                  <svg class="w-40 h-24 -mt-1 drop-shadow-md" viewBox="0 0 160 96" fill="none" aria-hidden="true">
+                    <!-- Awning -->
+                    <path d="M14 14H146L154 34H6L14 14Z" fill="#109B4D"></path>
+                    <path d="M28 14H44L40 34H22L28 14Z" fill="#FFFFFF"></path>
+                    <path d="M60 14H76L74 34H56L60 14Z" fill="#FFFFFF"></path>
+                    <path d="M92 14H108L108 34H90L92 14Z" fill="#FFFFFF"></path>
+                    <path d="M124 14H138L142 34H124L124 14Z" fill="#FFFFFF"></path>
+                    <!-- Storefront Body -->
+                    <rect x="16" y="34" width="128" height="46" rx="4" fill="#FFFFFF" stroke="#BDCABB" stroke-width="1.5"></rect>
+                    <!-- Glass Doors -->
+                    <rect x="52" y="42" width="56" height="38" rx="3" fill="#E6F7ED" stroke="#109B4D" stroke-width="1.5"></rect>
+                    <line x1="80" y1="42" x2="80" y2="80" stroke="#109B4D" stroke-width="1.5"></line>
+                    <!-- Side Counters -->
+                    <rect x="24" y="46" width="20" height="24" rx="2" fill="#EFF6EB" stroke="#BDCABB"></rect>
+                    <rect x="116" y="46" width="20" height="24" rx="2" fill="#EFF6EB" stroke="#BDCABB"></rect>
+                    <!-- Base Platform -->
+                    <ellipse cx="80" cy="84" rx="72" ry="9" fill="#48C16E" fill-opacity="0.28"></ellipse>
+                    <ellipse cx="80" cy="82" rx="64" ry="6" fill="#109B4D"></ellipse>
+                  </svg>
                 </div>
 
-                <!-- Main Balance Banner -->
-                <div class="rounded-lg bg-brand-green-deep text-light-on-primary p-gutter-lg flex items-center justify-between gap-gutter-md">
-                  <div class="flex flex-col gap-gutter-xs">
-                    <span data-design-text-token="label-md" class="font-label text-label-md text-brand-mint-soft">Available balance</span>
-                    <span data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg tabular-nums">₹ 8,42,610</span>
+                <!-- 1. Mobile Recharge (Top - 0 deg) -->
+                <a href="#services" class="absolute left-1/2 top-[3%] -translate-x-1/2 w-[104px] bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-2.5 ambient-card-shadow hover:border-brand-green hover:-translate-y-0.5 transition-all duration-state-change flex flex-col items-center gap-1.5 text-center z-20">
+                  <span class="w-9 h-9 rounded-md bg-warning-amber-soft text-warning-amber flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">smartphone</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface leading-tight">Mobile Recharge</span>
+                </a>
+
+                <!-- 2. DTH Recharge (Top-Right - 45 deg) -->
+                <a href="#services" class="absolute right-[10%] top-[14%] w-[104px] bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-2.5 ambient-card-shadow hover:border-brand-green hover:-translate-y-0.5 transition-all duration-state-change flex flex-col items-center gap-1.5 text-center z-20">
+                  <span class="w-9 h-9 rounded-md bg-info-blue-soft text-info-blue flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">tv</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface leading-tight">DTH Recharge</span>
+                </a>
+
+                <!-- 3. Bill Payments (BBPS) (Right - 90 deg) -->
+                <a href="#services" class="absolute right-[1%] top-1/2 -translate-y-1/2 w-[108px] bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-2.5 ambient-card-shadow hover:border-brand-green hover:-translate-y-[54%] transition-all duration-state-change flex flex-col items-center gap-1.5 text-center z-20">
+                  <span class="w-9 h-9 rounded-md bg-refund-red-soft text-refund-red flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">receipt_long</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface leading-tight">Bill Payments (BBPS)</span>
+                </a>
+
+                <!-- 4. CMS Collection (Bottom-Right - 135 deg) -->
+                <a href="#services" class="absolute right-[10%] bottom-[14%] w-[104px] bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-2.5 ambient-card-shadow hover:border-brand-green hover:-translate-y-0.5 transition-all duration-state-change flex flex-col items-center gap-1.5 text-center z-20">
+                  <span class="w-9 h-9 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">account_balance_wallet</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface leading-tight">CMS Collection</span>
+                </a>
+
+                <!-- 5. Flight Booking (Bottom - 180 deg) -->
+                <a href="#services" class="absolute left-1/2 bottom-[3%] -translate-x-1/2 w-[104px] bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-2.5 ambient-card-shadow hover:border-brand-green hover:-translate-y-0.5 transition-all duration-state-change flex flex-col items-center gap-1.5 text-center z-20">
+                  <span class="w-9 h-9 rounded-md bg-warning-amber-soft text-warning-amber flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">flight</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface leading-tight">Flight Booking</span>
+                </a>
+
+                <!-- 6. LIC & Insurance (Bottom-Left - 225 deg) -->
+                <a href="#services" class="absolute left-[10%] bottom-[14%] w-[104px] bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-2.5 ambient-card-shadow hover:border-brand-green hover:-translate-y-0.5 transition-all duration-state-change flex flex-col items-center gap-1.5 text-center z-20">
+                  <span class="w-9 h-9 rounded-md bg-success-green-soft text-success-green flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">verified_user</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface leading-tight">LIC &amp; Insurance</span>
+                </a>
+
+                <!-- 7. Credit Card Bill Pay (Left - 270 deg) -->
+                <a href="#services" class="absolute left-[1%] top-1/2 -translate-y-1/2 w-[108px] bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-2.5 ambient-card-shadow hover:border-brand-green hover:-translate-y-[54%] transition-all duration-state-change flex flex-col items-center gap-1.5 text-center z-20">
+                  <span class="w-9 h-9 rounded-md bg-info-blue-soft text-info-blue flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">credit_card</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface leading-tight">Credit Card Bill Pay</span>
+                </a>
+
+                <!-- 8. AEPS Withdrawal (Top-Left - 315 deg) -->
+                <a href="#services" class="absolute left-[10%] top-[14%] w-[104px] bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-lg p-2.5 ambient-card-shadow hover:border-brand-green hover:-translate-y-0.5 transition-all duration-state-change flex flex-col items-center gap-1.5 text-center z-20">
+                  <span class="w-9 h-9 rounded-md bg-brand-mint-soft text-brand-green flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">fingerprint</span>
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface leading-tight">AEPS Withdrawal</span>
+                </a>
+              </div>
+
+              <!-- Mobile Compact Hub View -->
+              <div class="sm:hidden bg-light-surface-container-lowest border border-light-outline-variant/70 rounded-xl p-gutter-md ambient-card-shadow flex flex-col gap-gutter-md">
+                <div class="rounded-lg bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+                  <div class="flex flex-col">
+                    <span class="font-headline text-headline-sm font-bold leading-tight">Your Shop</span>
+                    <span class="font-label text-label-sm text-brand-mint-soft">Digital Service Point</span>
                   </div>
-                  <div class="flex flex-col items-end gap-gutter-xs">
-                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-mint-soft">Success Rate</span>
-                    <span data-design-text-token="headline-md" class="font-headline text-headline-md tabular-nums text-brand-green-bright">99.2%</span>
-                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-brand-mint-soft">Settles &lt; 2s</span>
-                  </div>
+                  <span class="w-10 h-10 rounded-md bg-brand-green-bright/20 text-light-on-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">storefront</span>
+                  </span>
                 </div>
 
-                <!-- UPI & Payout Split Cards -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
-                  <div class="rounded-md bg-brand-mint-soft border border-light-secondary-container p-gutter-md flex items-center justify-between">
-                    <div class="flex flex-col gap-gutter-xs">
-                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">UPI Collections</span>
-                      <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">₹ 4.82L</span>
-                    </div>
-                    <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
-                      <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">qr_code_2</span>
-                    </div>
-                  </div>
-
-                  <div class="rounded-md bg-warning-amber-soft border border-light-outline-variant/40 p-gutter-md flex items-center justify-between">
-                    <div class="flex flex-col gap-gutter-xs">
-                      <span data-design-text-token="label-md" class="font-label text-label-md text-warning-amber">IMPS Payouts</span>
-                      <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">₹ 3.96L</span>
-                    </div>
-                    <div class="w-10 h-10 rounded-md bg-light-surface-container-lowest text-warning-amber flex items-center justify-center">
-                      <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">north_east</span>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Live Activity Rows -->
-                <div class="flex flex-col gap-gutter-sm">
-                  <div class="flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low">
-                    <div class="flex items-center gap-gutter-sm">
-                      <div class="w-8 h-8 rounded-full bg-success-green-soft text-success-green flex items-center justify-center">
-                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">south_west</span>
-                      </div>
-                      <div class="flex flex-col">
-                        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">UPI Payment · BBPS Bill</span>
-                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Just now · Instant credit</span>
-                      </div>
-                    </div>
-                    <span data-design-text-token="title-md" class="font-title text-title-md text-success-green tabular-nums">+₹ 2,000</span>
-                  </div>
-
-                  <div class="flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low">
-                    <div class="flex items-center gap-gutter-sm">
-                      <div class="w-8 h-8 rounded-full bg-warning-amber-soft text-warning-amber flex items-center justify-center">
-                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
-                      </div>
-                      <div class="flex flex-col">
-                        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">IMPS Payout · Beneficiary</span>
-                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1 min ago · Settled</span>
-                      </div>
-                    </div>
-                    <span data-design-text-token="title-md" class="font-title text-title-md text-warning-amber tabular-nums">−₹ 12,500</span>
-                  </div>
-                </div>
-
-                <!-- Service Quick Strip -->
-                <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant/60">
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Customer → SmartEdge → Beneficiary</span>
-                  <div class="flex items-center gap-gutter-xs">
-                    <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface">UPI</span>
-                    <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface">AEPS</span>
-                    <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface">BBPS</span>
-                    <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface">Travel</span>
-                  </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <a href="#services" class="flex items-center gap-gutter-sm p-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant/50">
+                    <span class="w-8 h-8 rounded-md bg-brand-mint-soft text-brand-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">fingerprint</span></span>
+                    <span class="font-label text-label-sm text-light-on-surface leading-tight">AEPS Withdrawal</span>
+                  </a>
+                  <a href="#services" class="flex items-center gap-gutter-sm p-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant/50">
+                    <span class="w-8 h-8 rounded-md bg-warning-amber-soft text-warning-amber flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">smartphone</span></span>
+                    <span class="font-label text-label-sm text-light-on-surface leading-tight">Mobile Recharge</span>
+                  </a>
+                  <a href="#services" class="flex items-center gap-gutter-sm p-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant/50">
+                    <span class="w-8 h-8 rounded-md bg-info-blue-soft text-info-blue flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">tv</span></span>
+                    <span class="font-label text-label-sm text-light-on-surface leading-tight">DTH Recharge</span>
+                  </a>
+                  <a href="#services" class="flex items-center gap-gutter-sm p-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant/50">
+                    <span class="w-8 h-8 rounded-md bg-refund-red-soft text-refund-red flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span></span>
+                    <span class="font-label text-label-sm text-light-on-surface leading-tight">Bill Payments (BBPS)</span>
+                  </a>
+                  <a href="#services" class="flex items-center gap-gutter-sm p-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant/50">
+                    <span class="w-8 h-8 rounded-md bg-brand-mint-soft text-light-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span></span>
+                    <span class="font-label text-label-sm text-light-on-surface leading-tight">CMS Collection</span>
+                  </a>
+                  <a href="#services" class="flex items-center gap-gutter-sm p-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant/50">
+                    <span class="w-8 h-8 rounded-md bg-warning-amber-soft text-warning-amber flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">flight</span></span>
+                    <span class="font-label text-label-sm text-light-on-surface leading-tight">Flight Booking</span>
+                  </a>
+                  <a href="#services" class="flex items-center gap-gutter-sm p-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant/50">
+                    <span class="w-8 h-8 rounded-md bg-success-green-soft text-success-green flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span></span>
+                    <span class="font-label text-label-sm text-light-on-surface leading-tight">LIC &amp; Insurance</span>
+                  </a>
+                  <a href="#services" class="flex items-center gap-gutter-sm p-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant/50">
+                    <span class="w-8 h-8 rounded-md bg-info-blue-soft text-info-blue flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">credit_card</span></span>
+                    <span class="font-label text-label-sm text-light-on-surface leading-tight">Credit Card Bill Pay</span>
+                  </a>
                 </div>
               </div>
             </div>
